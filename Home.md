@@ -1,0 +1,1 @@
+McLeanRegression implements the algorithm to regress a straight line through data in two or more dimensions with correlated uncertainties published in [McLean (2014)](http://www.sciencedirect.com/science/article/pii/S0016703713004870).  
